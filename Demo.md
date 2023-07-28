@@ -1,5 +1,5 @@
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/embed/W79vV-7FkqM)
+[Demo video on youtube](https://www.youtube.com/embed/W79vV-7FkqM)
 
 The updated version is a chrome extension.
 
