@@ -3,7 +3,9 @@
 
 The updated version is a chrome extension.
 
-![image](https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/4add0f6d-c547-4ac4-9a28-780ae12bd408)
+<img width="1564" alt="image" src="https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/864da592-61e8-4aee-97ed-1b6a5d37a31f">
+
+<img width="1679" alt="image" src="https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/a4db88e5-4a06-4f58-a9e4-d6e914f3a9d0">
 
 Usage: [https://github.com/aminblm/linkedin-engagement-assistant/wiki/Usage](https://github.com/aminblm/linkedin-engagement-assistant/wiki/Usage)
 
