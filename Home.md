@@ -32,15 +32,15 @@ There are several features and simplifications I'd like to add to this project. 
 
 ## 🔑 Key Features:
 
-- **Enhanced Like Automation:**
-- **Improved Commenting Capabilities:**
-- **Advanced Interaction Features:**
-- **Intelligent ChatGPT Integration:**
-- **Streamlined Home Likes:**
-- **Enhanced Reply Functionality:**
-- **Workflow Execution:**
-- **Streamlined Comment Management:**
-- **Event Invitations:**
+- **Enhanced Like Automation**
+- **Improved Commenting Capabilities**
+- **Advanced Interaction Features**
+- **Intelligent ChatGPT Integration**
+- **Streamlined Home Likes**
+- **Enhanced Reply Functionality**
+- **Workflow Execution**
+- **Streamlined Comment Management**
+- **Event Invitations**
 
 ## 🔝Benefits:
 
