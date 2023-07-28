@@ -1,4 +1,4 @@
-# LinkedIn Engagement Assistant
+# LinkedIn Assistant
 
 ![image](https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/a3daac7d-9022-4ce1-91c1-eeb7e027aad2)
 
