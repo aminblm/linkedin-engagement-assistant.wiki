@@ -7,10 +7,6 @@ Introducing the AI LinkedIn Engagement Assistant, a revolutionary tool designed 
 To modify, use, get documentation, or for your inquiries kindly contact me via:
 **amin@boulouma.com**
 
-## Updated UI is available now!
-
-![image](https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/ac58755f-3250-4e14-a920-4331acb698b9)
-
 ## Donation and Support 🥳
 
 With your support, I build, update, and work on this project. You can also purchase additional packages, tutorials, and materials explaining how this bot is working. 
