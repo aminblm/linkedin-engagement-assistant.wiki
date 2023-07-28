@@ -1,6 +1,6 @@
 # LinkedIn Engagement Assistant
 
-![gifdemo](https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/8e1a007d-d2d8-4c0e-9f61-b258719380e7)
+![image](https://github.com/aminblm/linkedin-engagement-assistant/assets/25132838/a3daac7d-9022-4ce1-91c1-eeb7e027aad2)
 
 Introducing the AI LinkedIn Engagement Assistant, a revolutionary tool designed to enhance your LinkedIn networking and engagement efforts. With its advanced automation features, this AI-powered assistant streamlines your interactions on LinkedIn, saving you time and boosting your online presence. Whether you're a job seeker, a professional looking to expand your network, or a business aiming to establish a strong online presence, the AI LinkedIn Engagement Assistant is here to help.
 
